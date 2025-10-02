@@ -9,7 +9,7 @@ base_charset = string.ascii_lowercase + string.ascii_uppercase + string.digits
 
 @dataclass
 class Args:
-    action: Literal["encrypt"] | Literal["decrypt"]
+    action: Literal["encrypt", "decrypt"]
     count: int
     words: str
 
